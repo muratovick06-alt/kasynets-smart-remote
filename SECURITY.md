@@ -16,4 +16,4 @@ The implementation notes describe the reviewed private build. They are not an
 independent security assessment, certification or promise of a response time.
 No public binary support or security-update lifecycle is announced here.
 
-See [privacy and data handling](docs/PRIVACY.md) for the current design.
+See [privacy and data handling](PRIVACY.md) for the current design.

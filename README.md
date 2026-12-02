@@ -115,6 +115,8 @@ These are development intentions, not commitments or availability dates. See [de
 
 ## Project discussion
 
+Read the [launch announcement](https://github.com/muratovick06-alt/kasynets-smart-remote/discussions/1) in **Announcements**.
+
 Questions about the product, device compatibility or the engineering approach are welcome in [GitHub Discussions](https://github.com/muratovick06-alt/kasynets-smart-remote/discussions). Please share device models and general observations, with personal and network details removed. This showcase does not accept application-source contributions.
 
 ## Author and ownership
