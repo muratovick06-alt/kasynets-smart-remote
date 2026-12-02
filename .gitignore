@@ -1,0 +1,21 @@
+# This repository is a documentation-only public showcase.
+# Application implementation and private build material belong elsewhere.
+*.apk
+*.aab
+*.apks
+*.zip
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+.env
+.env.*
+local.properties
+app/
+build/
+.gradle/
